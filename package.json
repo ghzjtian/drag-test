@@ -1,0 +1,14 @@
+{
+  "name": "dnd-kit-sandbox",
+  "main": "/src/index.js",
+  "dependencies": {
+    "@dnd-kit/abstract": "beta",
+    "@dnd-kit/dom": "beta",
+    "@dnd-kit/react": "beta",
+    "@dnd-kit/helpers": "beta",
+    "@dnd-kit/collision": "beta",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {}
+}
